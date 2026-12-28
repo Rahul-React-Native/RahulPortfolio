@@ -19,7 +19,7 @@ export default function Header() {
 
             </div>
             <h1 className="text-3xl sm:text-6xl lg:text-[66px] font-Ovo">React native Developer</h1>
-            <p className="max-w-2xl mx-auto font-Ovo">I am a React Native Mobile App Developer from India with 2+ years of experience building high-performance Android and iOS applications. I have developed and published production-ready apps using React Native, Redux, Firebase, Maps, and modern mobile development tools.</p>
+            <p className="max-w-2xl mx-auto font-Ovo">I am a React Native Mobile App Developer from India with 3+ years of experience building high-performance Android and iOS applications. I have developed and published production-ready apps using React Native, Redux, Firebase, Maps, and modern mobile development tools.</p>
 
             <div className="flex flex-col sm:flex-row items-center gap-4 mt-4">
                 <a href="#contact"
